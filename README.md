@@ -22,6 +22,7 @@
 ### 📫 Connect
 
 - **Email:** jisl1024@qq.com
+- **Blog:** https://jisl1024.github.io/
 - **公众号：** 纪东东
 
 ---
